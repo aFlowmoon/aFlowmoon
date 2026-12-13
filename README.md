@@ -1,16 +1,16 @@
-## Hi there 👋
+## aFlowmoon
 
-<!--
-**aFlowmoon/aFlowmoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Affiliation: South-Central Minzu University, China
 
-Here are some ideas to get you started:
+## Email: changyueliu316@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Natural Language Processing
+- Machine Learning
+- Deep Learning
+- Large Language Models
+
+## Education
+
+- Undergraduate Student, South-Central Minzu University
